@@ -1,0 +1,165 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(/photo/1768490091920.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    z-index: 100;
+    background-color: rgba(0,11,14,0.75);
+    box-shadow: 0 0 15px rgba(0,229,255,0.4),
+                inset 0 0 10px rgba(0,229,255,0.1);
+    backdrop-filter: blur(0.5px);
+}
+
+.navbar .logo h1 {
+    color:#52b2bf;
+    font-size: clamp(18px, 4vw, 24px);
+}
+
+.navbar .logo span {
+    color:#adff2f;
+}
+
+.navbar .menu a {
+    color: #52b2bf;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.navbar .menu a:hover {
+    color:#00ff7f;
+}
+
+/* Home Box */
+.home{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid #52b2bf;
+    padding: clamp(15px, 3vw, 20px);
+    width: clamp(300px, 90%, 500px);
+    border-radius: 10px;
+    background-color: rgba(0,11,14,0.75);
+    box-shadow: 0 0 15px rgba(0,229,255,0.4),
+                inset 0 0 10px rgba(0,229,255,0.1);
+    backdrop-filter: blur(1px);
+}
+
+.home input{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    background: none;
+    border: 2px solid #52b2bf;
+    color:#52b2bf;
+    border-radius: 5px;
+    font-size: clamp(14px, 2vw, 16px);
+}
+
+.home .masg{
+    padding-bottom: 65px;
+}
+
+.home .but{
+    margin-top: 15px;
+    padding: 10px;
+    width: 50%;
+    text-align: center;
+    background-color:#adff2f;
+    text-transform: capitalize;
+    font-family: sans-serif;
+    border-radius: 5px;
+    font-weight: bolder;
+    border: 2px solid green;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.home .but:hover{
+    background-color:#9cff1f;
+}
+
+.home label{
+    color: #52b2bf;
+    padding-left: 5px;
+    font-size: clamp(14px, 2vw, 16px);
+}
+
+/* -------- Responsive CSS -------- */
+
+/* شاشات أقل من 768px */
+@media (max-width: 768px){
+    .navbar{
+        padding: 0 20px;
+        height: 60px;
+    }
+    .navbar .menu a{
+        margin-left: 10px;
+        font-size: 14px;
+    }
+    .home{
+        width: 80%;
+        padding: 15px;
+    }
+    .home .but{
+        width: 70%;
+        margin-left: 0;
+    }
+}
+
+/* شاشات أقل من 480px */
+@media (max-width: 480px){
+    .navbar{
+        flex-direction: column;
+        height: auto;
+        padding: 10px 20px;
+    }
+    .navbar .logo h1{
+        font-size: 18px;
+    }
+    .navbar .menu{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+        text-align: center;
+    }
+    .home{
+        width: 90%;
+        padding: 10px;
+    }
+    .home input{
+        font-size: 14px;
+        padding: 8px;
+    }
+    .home .but{
+        width: 100%;
+        margin-left: 0;
+        font-size: 14px;
+    }
+}

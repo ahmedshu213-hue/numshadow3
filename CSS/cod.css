@@ -1,0 +1,192 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-color:#0b141a;
+    color: #333;
+}
+
+.main-{
+    display: flex;
+    min-height: 100vh;
+    flex-wrap: wrap; /* للسماح بالانخفاض عند الشاشات الصغيرة */
+}
+
+.sid{
+    width: 280px;
+    background-color:#202c33;
+    padding: 30px 20px;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    flex-shrink: 0;
+}
+
+.logo{
+    font-size: clamp(20px, 4vw, 26px);
+    font-weight: bold;
+    color: #00ff7f;
+    text-align: center;
+    margin-bottom: 50px;
+    border-bottom: 1px solid seagreen;
+    padding-bottom: 10px ;
+}
+
+.con{
+    display: flex;
+    flex-direction:column;
+    gap: 15px;
+}
+
+.sa {
+    display: flex;
+    text-decoration: none;
+    align-items: center;
+    padding: 12px 15px;
+    color:#bdc3c7;
+    border-radius: 10px;
+    transition: all 0.3s ease-out;
+    gap: 12px;
+}
+
+.sa:hover{
+    background-color: rgba(0, 255, 127, 0.15);
+    color:#00ff7f;
+    font-weight: bold;
+}
+
+.content{
+    flex: 1;
+    padding: clamp(20px, 5vw, 60px);
+    text-align: center;
+}
+
+.content .font {
+    margin-left: 12px;
+    font-size: clamp(30px, 10vw, 50px);
+}
+
+.content p{
+    font-size: clamp(14px, 2vw, 18px);
+    text-transform: capitalize;
+    color: #00a884;
+}
+
+.content h1{
+    color: #00a884;
+    text-transform: capitalize;
+    font-size: clamp(24px, 5vw, 36px);
+}
+
+.content img{
+    width: clamp(200px, 50%, 350px);
+    margin: 30px auto;
+    border: 2px solid #00a884;
+    border-radius: 40px;
+    display: block;
+}
+
+.country-item .fi {
+    border-radius: 3px; 
+    font-size: 1.2rem; 
+}
+
+.number{
+    background: #0f172a;
+    color: #00d4ff;
+    padding: clamp(20px, 5vw, 40px);
+    border-radius: 20px;
+    font-family: sans-serif;
+    font-size: clamp(2rem, 10vw, 3.5rem);
+    display:inline-block;
+    margin: 30px 0;
+    box-shadow: 0 0 25px rgba(0, 212, 255, 0.3);
+    text-shadow: 0 0 10px #00d4ff ,0 0 20px #00d4ff;
+}
+
+.inbox{
+    max-width: 600px;
+    margin: 40px auto;
+    text-align: right;
+    padding: 0 15px;
+}
+
+.sms{
+    background: white;
+    padding: clamp(10px, 3vw, 20px);
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 6px rgba(0 ,0, 0, 0.05);
+    border-right: 5px solid #00d4ff;
+}
+
+.sms strong {
+    color: #1a2a40;
+    display: block;
+    margin-bottom: 5px;
+    text-transform: capitalize;
+}
+
+.back-{
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #3498db;
+    text-decoration: none;
+}
+
+/* --------- Responsive CSS ------------ */
+
+/* شاشات أقل من 768px */
+@media (max-width: 768px){
+    .main-{
+        flex-direction: column;
+    }
+    .sid{
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 20px;
+    }
+    .content{
+        padding: 20px;
+    }
+    .content img{
+        width: 80%;
+        max-width: 300px;
+    }
+}
+
+/* شاشات أقل من 480px */
+@media (max-width: 480px){
+    .logo{
+        font-size: 20px;
+        margin-bottom: 30px;
+    }
+    .sa{
+        padding: 8px;
+        font-size: 14px;
+    }
+    .content .font{
+        font-size: 36px;
+    }
+    .content h1{
+        font-size: 22px;
+    }
+    .content p{
+        font-size: 14px;
+    }
+    .number{
+        font-size: 2rem;
+        padding: 20px;
+    }
+    .content img{
+        width: 90%;
+        max-width: 250px;
+    }
+    .inbox{
+        margin: 20px 10px;
+    }
+}

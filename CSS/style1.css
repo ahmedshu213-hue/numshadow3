@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background: #2d5a27;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    z-index: 100;
+    box-shadow: 0 5px 10px rgba(34, 197, 12, 0.3);
+}
+
+.navbar .logo h1 {
+    color: white;
+    font-size: clamp(18px, 3vw, 24px);
+}
+
+.navbar .logo span {
+    color: #52b2bf;
+}
+
+.navbar .menu a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: clamp(14px, 2vw, 16px);
+}
+
+.navbar .menu a:hover {
+    color: #52b2bf;
+}
+
+/* Body */
+body {
+    background: #f8faf8;
+}
+
+/* Login Box */
+.t1 {
+    position: relative;
+    width: clamp(300px, 80%, 800px);
+    max-width: 800px;
+    height: auto;
+    margin: 120px auto 50px auto;
+    background-image: url(/photo/1768502885054.jpg);
+    border-radius: 50px;
+    padding: clamp(30px, 5vw, 60px);
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background-size: cover;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Form Container */
+.ta1 {
+    position: relative;
+    z-index: 2;
+    width: clamp(250px, 90%, 320px);
+    margin-left: 0;
+    text-align: center;
+}
+
+/* Headings */
+h2 {
+    color: black;
+    font-size: clamp(20px, 4vw, 25px);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Input Boxes */
+.input-box1 {
+    position: relative;
+}
+
+.input-box1 input {
+    width: 100%;
+    height: 50px;
+    background: transparent;
+    border: 2px solid #00d4ff;
+    border-radius: 40px;
+    outline: none;
+    font-size: 16px;
+    padding: 0 20px 0 40px;
+    margin: 15px 0;
+    color: #fff;
+}
+
+.input-box1 .inco {
+    position: absolute;
+    left: 15px;
+    top: 28px;
+    color: royalblue;
+    font-size: 20px;
+}
+
+/* Forget Password */
+.forget {
+    margin: -10px 0 15px 0;
+}
+
+.forget a {
+    color: #6c757d;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.forget a:hover {
+    color: #52b2bf;
+}
+
+/* Button */
+button {
+    font-family: sans-serif;
+    width: 100%;
+    height: 45px;
+    border-radius: 40px;
+    background-color: royalblue;
+    border: none;
+    font-size: 16px;
+    color: cornflowerblue;
+    font-weight: 500;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+button:hover {
+    transform: translateX(-5px);
+}
+
+/* Sign Up */
+.sign {
+    font-size: 15px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+.sign p {
+    color: #63757d;
+}
+
+.sign p a {
+    color: #0a192f;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.sign p a:hover {
+    color: #52b2bf;
+}
+
+/* -------- Responsive CSS -------- */
+
+/* شاشات أقل من 1024px */
+@media (max-width: 1024px) {
+    .t1 {
+        flex-direction: column;
+        padding: 40px;
+    }
+
+    .ta1 {
+        margin-left: 0;
+    }
+}
+
+/* شاشات أقل من 768px */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0 20px;
+        flex-direction: column;
+        height: auto;
+        gap: 10px;
+    }
+
+    .navbar .menu a {
+        margin-left: 10px;
+    }
+
+    .t1 {
+        width: 90%;
+        margin: 100px auto 30px auto;
+        padding: 30px 20px;
+    }
+
+    .ta1 {
+        width: 100%;
+    }
+}
+
+/* شاشات أقل من 480px */
+@media (max-width: 480px) {
+    h2 {
+        font-size: 20px;
+    }
+
+    .input-box1 input {
+        height: 45px;
+        font-size: 14px;
+        padding: 0 15px 0 35px;
+    }
+
+    button {
+        font-size: 14px;
+        height: 45px;
+    }
+
+    .sign {
+        font-size: 13px;
+    }
+}
